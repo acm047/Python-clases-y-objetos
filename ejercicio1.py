@@ -1,7 +1,7 @@
 class Numero:
     def __init__(self, valor):
         self.valor = valor
-
+        
     def cuadrado(self):
         return self.valor ** 2
 
